@@ -15,4 +15,4 @@ Make sure you have Python installed (3.x recommended).
 Run the GUI:
 
 ```bash
-python gui.py
+python passGen_GUI.py
